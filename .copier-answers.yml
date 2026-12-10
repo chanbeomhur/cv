@@ -28,3 +28,5 @@ standard_repository: chanbeomhur/research-agent-home
 standard_repository_visibility: private
 test_runner: none
 working_branch: main
+
+#copier updated
